@@ -5,12 +5,6 @@
 * **Language:** TypeScript
 * **Design Pattern:** Data-driven assertions and modular file structure (`navigation.spec.ts`, `trading.spec.ts`, `edge-cases.spec.ts`, `content.spec.ts`)
 
-## Tech Stack
-* **Framework:** Playwright
-* **Language:** TypeScript
-* **Design Pattern:** Data-driven assertions and modular file structure (`navigation.spec.ts`, `content.spec.ts`, `trading.spec.ts`, `edge-cases.spec.ts`)
-
-
 ## Setup & Execution
 1. Install dependencies: `npm install`
 2. Run tests headlessly: `npx playwright test`
